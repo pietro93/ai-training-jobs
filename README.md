@@ -4,7 +4,7 @@
 > Updated every Monday. Full board: **[aitrainer.work](https://aitrainer.work)**
 
 ![Weekly Update](https://img.shields.io/badge/updated-weekly-brightgreen)
-![Jobs](https://img.shields.io/badge/active%20jobs-3956-blue)
+![Jobs](https://img.shields.io/badge/active%20jobs-4091-blue)
 ![Platforms](https://img.shields.io/badge/platforms-7-orange)
 
 ---
@@ -55,21 +55,21 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Agent Engineer](https://aitrainer.work/jobs/mercor/agent-engineer) | $300/task | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/agent-engineer) |
 | [CUDA Engineering Expert](https://aitrainer.work/jobs/mercor/cuda-engineering-expert) | $300/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/cuda-engineering-expert) |
 | [Software Engineer](https://aitrainer.work/jobs/micro1/software-engineer-1) | $260/hr | Micro1 | Remote · Master's | [View →](https://aitrainer.work/jobs/micro1/software-engineer-1) |
+| [Software Engineering Specialist](https://aitrainer.work/jobs/micro1/software-engineering-specialist) | $200/hr | Micro1 | Remote, United States · Bachelor's | [View →](https://aitrainer.work/jobs/micro1/software-engineering-specialist) |
 | [Infrastructure / Site Reliability Engineer (SRE)](https://aitrainer.work/jobs/mercor/infrastructure-site-reliability-engineer-sre) | $200/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/infrastructure-site-reliability-engineer-sre) |
 | [Legacy Codebase Migration Expert](https://aitrainer.work/jobs/mercor/legacy-codebase-migration-expert) | $200/hr | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/legacy-codebase-migration-expert) |
 | [Builders & Developers: Share Your AI Coding Sessions](https://aitrainer.work/jobs/mercor/builders-developers-share-your-ai-coding-sessions) | $200/task | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/builders-developers-share-your-ai-coding-sessions) |
+| [AI Engineer Expert](https://aitrainer.work/jobs/ethos/ai-engineer-expert-1) | $200/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/ai-engineer-expert-1) |
+| [AI-Native Software Engineer Expert](https://aitrainer.work/jobs/ethos/ai-native-software-engineer-expert) | $200/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/ai-native-software-engineer-expert) |
+| [Developer Advocate Expert](https://aitrainer.work/jobs/ethos/developer-advocate-expert) | $200/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/developer-advocate-expert) |
 | [Full Stack Engineer Expert](https://aitrainer.work/jobs/ethos/full-stack-engineer-expert) | $200/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/full-stack-engineer-expert) |
 | [Open Source Developer Expert](https://aitrainer.work/jobs/ethos/open-source-developer-expert) | $200/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/open-source-developer-expert) |
 | [Rubrics-Trained Generalist Experts](https://aitrainer.work/jobs/mercor/rubrics-trained-generalist-experts) | $180/hr | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/rubrics-trained-generalist-experts) |
+| [Rust Architect / Backend Developer](https://aitrainer.work/jobs/micro1/rust-architect-backend-developer) | $175/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/rust-architect-backend-developer) |
 | [UK-Based Data Engineering Experts](https://aitrainer.work/jobs/mercor/uk-based-data-engineering-experts) | $170/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/uk-based-data-engineering-experts) |
-| [Machine Learning Engineer Talent Network](https://aitrainer.work/jobs/mercor/machine-learning-engineer-talent-network) | $160/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/machine-learning-engineer-talent-network) |
-| [Propulsion Engineer](https://aitrainer.work/jobs/sme-careers/propulsion-engineer) | $160/hr | SME Careers | Worldwide · Bachelor's | [View →](https://aitrainer.work/jobs/sme-careers/propulsion-engineer) |
-| [Open Source Maintainer / Core Contributor – Software Engineer](https://aitrainer.work/jobs/mercor/open-source-maintainer-core-contributor-software-engineer) | $150/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/open-source-maintainer-core-contributor-software-engineer) |
-| [Senior Data Scientist and Data Engineering Experts](https://aitrainer.work/jobs/mercor/senior-data-scientist-and-data-engineering-experts) | $150/hr | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/senior-data-scientist-and-data-engineering-experts) |
-| [Senior Software Engineering Experts](https://aitrainer.work/jobs/mercor/senior-software-engineering-experts) | $150/hr | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/senior-software-engineering-experts) |
-| [UK Based Software Engineers (COBOL)](https://aitrainer.work/jobs/mercor/uk-based-software-engineers-cobol) | $150/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/uk-based-software-engineers-cobol) |
+| [Design Engineer and Creative Developer Expert](https://aitrainer.work/jobs/ethos/design-engineer-and-creative-developer-expert) | $162/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/design-engineer-and-creative-developer-expert) |
 
-> 525 more roles available → **[Browse all Coding & Software Engineering jobs](https://aitrainer.work/jobs/coding)**
+> 532 more roles available → **[Browse all Coding & Software Engineering jobs](https://aitrainer.work/jobs/coding)**
 
 <a name="data-science"></a>
 
@@ -78,12 +78,15 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | Job Title | Pay | Platform | Eligibility | Details |
 |-----------|-----|----------|-------------|--------|
 | [Data Scientist](https://aitrainer.work/jobs/micro1/data-scientist) | $260/hr | Micro1 | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/micro1/data-scientist) |
+| [Analytics Leader Expert](https://aitrainer.work/jobs/ethos/analytics-leader-expert) | $162/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/analytics-leader-expert) |
+| [Data Scientist Expert](https://aitrainer.work/jobs/ethos/data-scientist-expert) | $162/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/data-scientist-expert) |
 | [Quantitative Finance Expert](https://aitrainer.work/jobs/mercor/quantitative-finance-expert) | $150/hr | Mercor | Remote · PhD | [View →](https://aitrainer.work/jobs/mercor/quantitative-finance-expert) |
 | [UK-based Data Scientists](https://aitrainer.work/jobs/mercor/uk-based-data-scientists) | $150/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/uk-based-data-scientists) |
 | [Product Data Scientist Expert](https://aitrainer.work/jobs/ethos/product-data-scientist-expert) | $150/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/product-data-scientist-expert) |
 | [Data Scientist - AI Reviewer Expert](https://aitrainer.work/jobs/ethos/data-scientist-ai-reviewer-expert) | $150/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/data-scientist-ai-reviewer-expert) |
 | [Biostatistician](https://aitrainer.work/jobs/mercor/biostatistician) | $145/hr | Mercor | Remote · PhD | [View →](https://aitrainer.work/jobs/mercor/biostatistician) |
 | [Experienced & Credentialed Data Scientists](https://aitrainer.work/jobs/mercor/experienced-credentialed-data-scientists) | $130/hr | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/experienced-credentialed-data-scientists) |
+| [Pediatrician](https://aitrainer.work/jobs/micro1/pediatrician) | $125/hr | Micro1 | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/micro1/pediatrician) |
 | [Data Scientist Talent Network](https://aitrainer.work/jobs/mercor/data-scientist-talent-network) | $125/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/data-scientist-talent-network) |
 | [Project Management Specialists (4+ yrs)](https://aitrainer.work/jobs/mercor/project-management-specialists-4-yrs-2) | $120/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/project-management-specialists-4-yrs-2) |
 | [Quantitative Rates Researcher](https://aitrainer.work/jobs/micro1/quantitative-rates-researcher) | $115/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/quantitative-rates-researcher) |
@@ -95,15 +98,12 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Data analysis / quantitative readouts Evaluator](https://aitrainer.work/jobs/mercor/data-analysis-quantitative-readouts-evaluator) | $100/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/data-analysis-quantitative-readouts-evaluator) |
 | [Investment Services Expert](https://aitrainer.work/jobs/mercor/investment-services-expert) | $100/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/investment-services-expert) |
 | [Data Scientist](https://aitrainer.work/jobs/sme-careers/data-scientist) | $100/hr | SME Careers | Worldwide · Bachelor's | [View →](https://aitrainer.work/jobs/sme-careers/data-scientist) |
-| [Data Scientist Expert](https://aitrainer.work/jobs/ethos/data-scientist-expert) | $100/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/data-scientist-expert) |
+| [Analytics Manager Expert](https://aitrainer.work/jobs/ethos/analytics-manager-expert) | $100/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/analytics-manager-expert) |
 | [Lead Data Scientist Expert](https://aitrainer.work/jobs/ethos/lead-data-scientist-expert) | $100/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/lead-data-scientist-expert) |
 | [Senior Data Scientist Expert](https://aitrainer.work/jobs/ethos/senior-data-scientist-expert) | $100/hr | Ethos | Remote | [View →](https://aitrainer.work/jobs/ethos/senior-data-scientist-expert) |
 | [Machine Learning Expert](https://aitrainer.work/jobs/mercor/machine-learning-expert) | $95/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/machine-learning-expert) |
-| [Business Intelligence Analyst Talent Network](https://aitrainer.work/jobs/mercor/business-intelligence-analyst-talent-network) | $95/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/business-intelligence-analyst-talent-network) |
-| [Mathematics Research Collaborator (Part-time)](https://aitrainer.work/jobs/mercor/mathematics-research-collaborator-part-time) | $95/hr | Mercor | Remote · PhD | [View →](https://aitrainer.work/jobs/mercor/mathematics-research-collaborator-part-time) |
-| [General Finance Expert](https://aitrainer.work/jobs/mercor/general-finance-expert) | $95/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/general-finance-expert) |
 
-> 69 more roles available → **[Browse all Data Science & Mathematics jobs](https://aitrainer.work/jobs/data-science)**
+> 72 more roles available → **[Browse all Data Science & Mathematics jobs](https://aitrainer.work/jobs/data-science)**
 
 <a name="stem"></a>
 
@@ -115,7 +115,6 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Agency Management System Administrator / Technology Lead – Paid Research Interview](https://aitrainer.work/jobs/mercor/agency-management-system-administrator-technology-lead-paid-research-interview) | $380/task | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/agency-management-system-administrator-technology-lead-paid-research-interview) |
 | [Distinguished Researcher, Research Program](https://aitrainer.work/jobs/micro1/distinguished-researcher-research-program) | $300/hr | Micro1 | Remote · PhD | [View →](https://aitrainer.work/jobs/micro1/distinguished-researcher-research-program) |
 | [Research Scientist - Computer Science & Computational Physics](https://aitrainer.work/jobs/micro1/research-scientist-computer-science-computational-physics) | $250/hr | Micro1 | Remote · PhD | [View →](https://aitrainer.work/jobs/micro1/research-scientist-computer-science-computational-physics) |
-| [Principal Research Scientist (Computer Science / Computational Physics)](https://aitrainer.work/jobs/micro1/principal-research-scientist-computer-science-computational-physics) | $250/hr | Micro1 | Remote · Master's | [View →](https://aitrainer.work/jobs/micro1/principal-research-scientist-computer-science-computational-physics) |
 | [US & UK-Based Labor & Employment Lawyers](https://aitrainer.work/jobs/mercor/us-uk-based-labor-employment-lawyers) | $237.5/hr | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/us-uk-based-labor-employment-lawyers) |
 | [Finance Expert — Quant Research & Systematic Trading](https://aitrainer.work/jobs/mercor/finance-expert-quant-research-systematic-trading) | $195/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/finance-expert-quant-research-systematic-trading) |
 | [Chemistry Researchers (Part-time)](https://aitrainer.work/jobs/mercor/chemistry-researchers-part-time) | $175/hr | Mercor | Remote · PhD | [View →](https://aitrainer.work/jobs/mercor/chemistry-researchers-part-time) |
@@ -124,7 +123,6 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Physics Expert (Gravity and Holography)](https://aitrainer.work/jobs/micro1/physics-expert-gravity-and-holography-1) | $135/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/physics-expert-gravity-and-holography-1) |
 | [Physics Expert (Quantum Optics and Atomic Physics)](https://aitrainer.work/jobs/micro1/physics-expert-quantum-optics-and-atomic-physics-2) | $135/hr | Micro1 | Remote · PhD | [View →](https://aitrainer.work/jobs/micro1/physics-expert-quantum-optics-and-atomic-physics-2) |
 | [Physics Expert (PhD / Postdoc)](https://aitrainer.work/jobs/micro1/physics-expert-phd-postdoc-3) | $135/hr | Micro1 | Remote · PhD | [View →](https://aitrainer.work/jobs/micro1/physics-expert-phd-postdoc-3) |
-| [Weapons Systems Operator](https://aitrainer.work/jobs/micro1/weapons-systems-operator) | $125/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/weapons-systems-operator) |
 | [Physics PhD (Top 50 Program, US/UK/CA)](https://aitrainer.work/jobs/mercor/physics-phd-top-50-program-usukca-2) | $125/hr | Mercor | Remote · PhD | [View →](https://aitrainer.work/jobs/mercor/physics-phd-top-50-program-usukca-2) |
 | [Legal Expert — Employment / Labor](https://aitrainer.work/jobs/mercor/legal-expert-employment-labor) | $125/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/legal-expert-employment-labor) |
 | [Cybersecurity Labeling Expert](https://aitrainer.work/jobs/mercor/cybersecurity-labeling-expert) | $125/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/cybersecurity-labeling-expert) |
@@ -135,9 +133,11 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [LLM Research Scientist (Pre-training & Computer Vision & Adversarial Robustness)](https://aitrainer.work/jobs/mercor/llm-research-scientist-pre-training-computer-vision-adversarial-robustness) | $110/hr | Mercor | Remote · PhD | [View →](https://aitrainer.work/jobs/mercor/llm-research-scientist-pre-training-computer-vision-adversarial-robustness) |
 | [Legal Researcher](https://aitrainer.work/jobs/sme-careers/legal-researcher) | $110/hr | SME Careers | Worldwide | [View →](https://aitrainer.work/jobs/sme-careers/legal-researcher) |
 | [Research Physics Expert](https://aitrainer.work/jobs/mercor/research-physics-expert) | $107.5/task | Mercor | Remote · PhD | [View →](https://aitrainer.work/jobs/mercor/research-physics-expert) |
-| [Legal Expert (Employment & Labor Law)](https://aitrainer.work/jobs/micro1/legal-expert-employment-labor-law-6) | $105/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/legal-expert-employment-labor-law-6) |
+| [Legal Expert (Employment & Labor Law)](https://aitrainer.work/jobs/micro1/legal-expert-employment-labor-law-28) | $105/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/legal-expert-employment-labor-law-28) |
+| [Legal Expert (Employment & Labor)](https://aitrainer.work/jobs/micro1/legal-expert-employment-labor-32) | $105/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/legal-expert-employment-labor-32) |
+| [STEM PhD (AI Subject Matter Experts)](https://aitrainer.work/jobs/mercor/stem-phd-ai-subject-matter-experts) | $105/hr | Mercor | Remote · PhD | [View →](https://aitrainer.work/jobs/mercor/stem-phd-ai-subject-matter-experts) |
 
-> 209 more roles available → **[Browse all STEM & Science jobs](https://aitrainer.work/jobs/stem)**
+> 208 more roles available → **[Browse all STEM & Science jobs](https://aitrainer.work/jobs/stem)**
 
 <a name="healthcare"></a>
 
@@ -171,7 +171,7 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Multilingual Inpatient Hospitalist (MD) — Clinical Documentation & AI Evaluation](https://aitrainer.work/jobs/mercor/multilingual-inpatient-hospitalist-md-clinical-documentation-ai-evaluation) | $170/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/multilingual-inpatient-hospitalist-md-clinical-documentation-ai-evaluation) |
 | [Healthcare Expert (MD, DO, RN, NP, PA, MPH)](https://aitrainer.work/jobs/mercor/healthcare-expert-md-do-rn-np-pa-mph-2) | $170/hr | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/healthcare-expert-md-do-rn-np-pa-mph-2) |
 
-> 201 more roles available → **[Browse all Healthcare & Medical jobs](https://aitrainer.work/jobs/healthcare)**
+> 203 more roles available → **[Browse all Healthcare & Medical jobs](https://aitrainer.work/jobs/healthcare)**
 
 <a name="finance"></a>
 
@@ -195,17 +195,17 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [UK-Based Legal Experts: Magic Circle](https://aitrainer.work/jobs/mercor/uk-based-legal-experts-magic-circle) | $225/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/uk-based-legal-experts-magic-circle) |
 | [Cross-Border Financial Services Expert (Brazil ↔ USA)](https://aitrainer.work/jobs/mercor/cross-border-financial-services-expert-brazil-usa) | $210/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/cross-border-financial-services-expert-brazil-usa) |
 | [Finance Expert — Trading, Derivatives & Crypto](https://aitrainer.work/jobs/mercor/finance-expert-trading-derivatives-crypto) | $207.5/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/finance-expert-trading-derivatives-crypto) |
+| [Executive Presentation Strategy Expert (Business & Technical)](https://aitrainer.work/jobs/micro1/executive-presentation-strategy-expert-business-technical) | $205/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/executive-presentation-strategy-expert-business-technical) |
 | [Federal Civil Litigation Attorney](https://aitrainer.work/jobs/micro1/federal-civil-litigation-attorney) | $200/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/federal-civil-litigation-attorney) |
 | [Hedge Fund Expert](https://aitrainer.work/jobs/mercor/hedge-fund-expert) | $200/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/hedge-fund-expert) |
 | [Investment Banking Expert](https://aitrainer.work/jobs/mercor/investment-banking-expert-4) | $185/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/investment-banking-expert-4) |
 | [US Patent Attorney — Prosecution & Litigation](https://aitrainer.work/jobs/mercor/us-patent-attorney-prosecution-litigation) | $180/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/us-patent-attorney-prosecution-litigation) |
 | [Water Infrastructure & Municipal Finance Expert (U.S.)](https://aitrainer.work/jobs/mercor/water-infrastructure-municipal-finance-expert-us) | $180/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/water-infrastructure-municipal-finance-expert-us) |
-| [Executive Presentation Strategy Expert (Business & Technical)](https://aitrainer.work/jobs/micro1/executive-presentation-strategy-expert-business-technical) | $175/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/executive-presentation-strategy-expert-business-technical) |
 | [Finance Expert — Real Assets, Project Finance & Resources](https://aitrainer.work/jobs/mercor/finance-expert-real-assets-project-finance-resources) | $175/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/finance-expert-real-assets-project-finance-resources) |
 | [UK-Based Accounting Specialists](https://aitrainer.work/jobs/mercor/uk-based-accounting-specialists) | $175/hr | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/uk-based-accounting-specialists) |
 | [Finance Expert — IB, PE, VC & Fund Formation](https://aitrainer.work/jobs/mercor/finance-expert-ib-pe-vc-fund-formation) | $173.5/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/finance-expert-ib-pe-vc-fund-formation) |
 
-> 1212 more roles available → **[Browse all Finance, Business & Legal jobs](https://aitrainer.work/jobs/finance)**
+> 1290 more roles available → **[Browse all Finance, Business & Legal jobs](https://aitrainer.work/jobs/finance)**
 
 <a name="languages"></a>
 
@@ -239,7 +239,7 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Argentinian Spanish Audio Generalist Evaluator Expert](https://aitrainer.work/jobs/mercor/argentinian-spanish-audio-generalist-evaluator-expert) | $50/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/argentinian-spanish-audio-generalist-evaluator-expert) |
 | [Cantonese Audio Generalist Evaluator Expert](https://aitrainer.work/jobs/mercor/cantonese-audio-generalist-evaluator-expert) | $50/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/cantonese-audio-generalist-evaluator-expert) |
 
-> 140 more roles available → **[Browse all Languages & Translation jobs](https://aitrainer.work/jobs/languages)**
+> 139 more roles available → **[Browse all Languages & Translation jobs](https://aitrainer.work/jobs/languages)**
 
 <a name="creative"></a>
 
@@ -262,6 +262,7 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Voice Actor: CX Agent Voice Cloning (USA)](https://aitrainer.work/jobs/mercor/voice-actor-cx-agent-voice-cloning-usa-10) | $125/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/voice-actor-cx-agent-voice-cloning-usa-10) |
 | [Compensation & Equity Expert (Total Rewards)](https://aitrainer.work/jobs/mercor/compensation-equity-expert-total-rewards) | $125/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/compensation-equity-expert-total-rewards) |
 | [Mergers & Acquisitions (M&A) Analyst](https://aitrainer.work/jobs/sme-careers/mergers-acquisitions-ma-analyst) | $125/hr | SME Careers | Worldwide · Bachelor's | [View →](https://aitrainer.work/jobs/sme-careers/mergers-acquisitions-ma-analyst) |
+| [Aerospace Design Lead - Machined Parts and GD&T](https://aitrainer.work/jobs/micro1/aerospace-design-lead-machined-parts-and-gdt) | $122.5/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/aerospace-design-lead-machined-parts-and-gdt) |
 | [Brand / Creative Marketing Professionals](https://aitrainer.work/jobs/mercor/brand-creative-marketing-professionals) | $120/hr | Mercor | Remote · Bachelor's | [View →](https://aitrainer.work/jobs/mercor/brand-creative-marketing-professionals) |
 | [Equity Research Expert](https://aitrainer.work/jobs/mercor/equity-research-expert) | $120/hr | Mercor | Remote · Master's | [View →](https://aitrainer.work/jobs/mercor/equity-research-expert) |
 | [Insurance Domain Experts (Underwriting, Claims, Compliance) for AI Workflow Training](https://aitrainer.work/jobs/mercor/insurance-domain-experts-underwriting-claims-compliance-for-ai-workflow-training) | $120/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/insurance-domain-experts-underwriting-claims-compliance-for-ai-workflow-training) |
@@ -271,9 +272,8 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Equity & Credit Research Expert](https://aitrainer.work/jobs/micro1/equity-credit-research-expert) | $105/hr | Micro1 | Remote | [View →](https://aitrainer.work/jobs/micro1/equity-credit-research-expert) |
 | [Voice Actor: CX Agent Voice Cloning (Swiss German)](https://aitrainer.work/jobs/mercor/voice-actor-cx-agent-voice-cloning-swiss-german-4) | $100/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/voice-actor-cx-agent-voice-cloning-swiss-german-4) |
 | [Chip Design Expert (RTL Design & Verification)](https://aitrainer.work/jobs/mercor/chip-design-expert-rtl-design-verification) | $100/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/chip-design-expert-rtl-design-verification) |
-| [People ops / recruiting Evaluator](https://aitrainer.work/jobs/mercor/people-ops-recruiting-evaluator) | $100/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/people-ops-recruiting-evaluator) |
 
-> 303 more roles available → **[Browse all Creative, Design & Writing jobs](https://aitrainer.work/jobs/creative)**
+> 331 more roles available → **[Browse all Creative, Design & Writing jobs](https://aitrainer.work/jobs/creative)**
 
 <a name="generalist"></a>
 
@@ -307,7 +307,7 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Credit Analysts](https://aitrainer.work/jobs/mercor/credit-analysts) | $82.5/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/credit-analysts) |
 | [Electro-Mechanical and Mechatronics Technologists and Technicians](https://aitrainer.work/jobs/mercor/electro-mechanical-and-mechatronics-technologists-and-technicians) | $82.5/hr | Mercor | Remote | [View →](https://aitrainer.work/jobs/mercor/electro-mechanical-and-mechatronics-technologists-and-technicians) |
 
-> 160 more roles available → **[Browse all Generalist & Entry-Level jobs](https://aitrainer.work/jobs/generalist)**
+> 163 more roles available → **[Browse all Generalist & Entry-Level jobs](https://aitrainer.work/jobs/generalist)**
 
 ---
 
@@ -330,6 +330,9 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Manufacturing - Aerospace & Defense Expert](https://aitrainer.work/jobs/mercor/manufacturing-aerospace-defense-expert) | $1300/task | Mercor | [View →](https://aitrainer.work/jobs/mercor/manufacturing-aerospace-defense-expert) |
 | [Regulatory Compliance & Risk Management Expert](https://aitrainer.work/jobs/mercor/regulatory-compliance-risk-management-expert) | $1300/task | Mercor | [View →](https://aitrainer.work/jobs/mercor/regulatory-compliance-risk-management-expert) |
 | [Special Education Expert](https://aitrainer.work/jobs/mercor/special-education-expert) | $925/task | Mercor | [View →](https://aitrainer.work/jobs/mercor/special-education-expert) |
+| [Photographer (Australia and New Zealand ONLY)](https://aitrainer.work/jobs/micro1/photographer-australia-and-new-zealand-only-1) | $750/submission | Micro1 | [View →](https://aitrainer.work/jobs/micro1/photographer-australia-and-new-zealand-only-1) |
+| [Photographer (Japan/ South Korea ONLY)](https://aitrainer.work/jobs/micro1/photographer-japan-south-korea-only-2) | $750/submission | Micro1 | [View →](https://aitrainer.work/jobs/micro1/photographer-japan-south-korea-only-2) |
+| [Photographer – Sony A1 II or a7R VI (Remote, Project-Based)](https://aitrainer.work/jobs/micro1/photographer-sony-a1-ii-or-a7r-vi-remote-project-based) | $750/submission | Micro1 | [View →](https://aitrainer.work/jobs/micro1/photographer-sony-a1-ii-or-a7r-vi-remote-project-based) |
 | [Professional Photographer – Sony A1 II or a7R VI (Remote, Project-Based)](https://aitrainer.work/jobs/micro1/professional-photographer-sony-a1-ii-or-a7r-vi-remote-project-based) | $750/submission | Micro1 | [View →](https://aitrainer.work/jobs/micro1/professional-photographer-sony-a1-ii-or-a7r-vi-remote-project-based) |
 | [Accounting Expert](https://aitrainer.work/jobs/mercor/accounting-expert-5) | $700/task | Mercor | [View →](https://aitrainer.work/jobs/mercor/accounting-expert-5) |
 | [Technical Accounting & SEC Reporting Specialist](https://aitrainer.work/jobs/mercor/technical-accounting-sec-reporting-specialist) | $700/task | Mercor | [View →](https://aitrainer.work/jobs/mercor/technical-accounting-sec-reporting-specialist) |
@@ -344,9 +347,6 @@ All jobs include a referral link. Applying through the links here (via [aitraine
 | [Independent Insurance Agency Owner / Principal – Paid Research Interview](https://aitrainer.work/jobs/mercor/independent-insurance-agency-owner-principal-paid-research-interview) | $450/task | Mercor | [View →](https://aitrainer.work/jobs/mercor/independent-insurance-agency-owner-principal-paid-research-interview) |
 | [Cyber Engineer (3+ Years Experience)](https://aitrainer.work/jobs/mercor/cyber-engineer-3-years-experience) | $400/task | Mercor | [View →](https://aitrainer.work/jobs/mercor/cyber-engineer-3-years-experience) |
 | [Retail Trader](https://aitrainer.work/jobs/mercor/retail-trader) | $400/task | Mercor | [View →](https://aitrainer.work/jobs/mercor/retail-trader) |
-| [Oncologist](https://aitrainer.work/jobs/mercor/oncologist) | $400/hr | Mercor | [View →](https://aitrainer.work/jobs/mercor/oncologist) |
-| [Software Expert (Scientific and Analytical)](https://aitrainer.work/jobs/mercor/software-expert-scientific-and-analytical-5) | $400/hr | Mercor | [View →](https://aitrainer.work/jobs/mercor/software-expert-scientific-and-analytical-5) |
-| [Software Expert (Operating System)](https://aitrainer.work/jobs/mercor/software-expert-operating-system-6) | $400/hr | Mercor | [View →](https://aitrainer.work/jobs/mercor/software-expert-operating-system-6) |
 
 ---
 
@@ -366,7 +366,7 @@ This repo is maintained by **[aitrainer.work](https://aitrainer.work)** — the 
 
 ### Useful links
 
-- [Full job board](https://aitrainer.work) — all 3956+ active jobs with filters
+- [Full job board](https://aitrainer.work) — all 4091+ active jobs with filters
 - [Platform comparison](https://aitrainer.work/platforms) — pay rates, requirements, reviews
 - [Guides](https://aitrainer.work/guides) — how to get started, profile tips, interview prep
 - [Academy](https://aitrainer.work/academy) — free RLHF training course
@@ -377,4 +377,4 @@ This list is auto-generated weekly. To report a broken link or suggest a platfor
 
 ---
 
-*Last updated: 2026-12-07 · 3956 active jobs · Auto-generated by [aitrainer.work](https://aitrainer.work)*
+*Last updated: 2026-12-15 · 4091 active jobs · Auto-generated by [aitrainer.work](https://aitrainer.work)*
